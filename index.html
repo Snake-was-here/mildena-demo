@@ -50,7 +50,16 @@ footer{padding:32px 16px 96px;color:#5b6570;font-size:14px}
 </div></div></section>
 
 <section><div class="wrap"><h2>Paslaugos</h2>
-<div id="services"></div>
+<div class="service"><div><h3>Burnos higiena</h3><p>Apnašų ir akmenų šalinimas, poliravimas, profilaktika.</p></div><div class="side"><div class="price">80–90 €</div><a href="#uzklausa" data-service="Burnos higiena">Registruotis</a></div></div>
+<div class="service"><div><h3>Estetinis plombavimas</h3><p>Natūrali spalva ir forma. Vieno danties kaina.</p></div><div class="side"><div class="price">140–180 €</div><a href="#uzklausa" data-service="Estetinis plombavimas">Registruotis</a></div></div>
+<div class="service"><div><h3>Endodontinis gydymas</h3><p>Šaknų kanalų gydymas. Vienas kanalas su plombavimu 80 €, laikina plomba 10 €, užpildymas kalciu 30 €.</p></div><div class="side"><div class="price">80 €</div><a href="#uzklausa" data-service="Endodontinis gydymas">Registruotis</a></div></div>
+<div class="service"><div><h3>Dantų implantai</h3><p>Vieno danties implantas su implantavimu ir operaciniu rinkiniu. Vainikėlis atskirai.</p></div><div class="side"><div class="price">680–880 €</div><a href="#uzklausa" data-service="Dantų implantai">Registruotis</a></div></div>
+<div class="service"><div><h3>Dantų šalinimas</h3><p>Saugus pašalinimas. Protinio danties šalinimas 130–160 €.</p></div><div class="side"><div class="price">60–80 €</div><a href="#uzklausa" data-service="Dantų šalinimas">Registruotis</a></div></div>
+<div class="service"><div><h3>Cirkonio keramikos vainikėlis</h3><p>Danties formos ir spalvos atkūrimas. Ant implanto 680 €, cementavimas 40 €.</p></div><div class="side"><div class="price">400 €</div><a href="#uzklausa" data-service="Cirkonio keramikos vainikėlis">Registruotis</a></div></div>
+<div class="service"><div><h3>Dantų laminatės</h3><p>Vieno danties porceliano laminatė.</p></div><div class="side"><div class="price">400 €</div><a href="#uzklausa" data-service="Dantų laminatės">Registruotis</a></div></div>
+<div class="service"><div><h3>Išimami dantų protezai</h3><p>Pilnas arba dalinis nuimamas protezas 580 €, lanko atraminis protezas 880 €.</p></div><div class="side"><div class="price">580 €</div><a href="#uzklausa" data-service="Išimami dantų protezai">Registruotis</a></div></div>
+<div class="service"><div><h3>Dantų balinimas kapomis</h3><p>Individualios kapos naudojimui namuose.</p></div><div class="side"><div class="price">Kaina telefonu</div><a href="#uzklausa" data-service="Dantų balinimas kapomis">Registruotis</a></div></div>
+<div class="service"><div><h3>Konsultacija</h3><p>Gydantis dantis nemokama.</p></div><div class="side"><div class="price">Nemokama</div><a href="#uzklausa" data-service="Konsultacija">Registruotis</a></div></div>
 <p>Dirbame su ligonių kasomis. Tikslią kainą ir gydymo planą patvirtinsime telefonu arba konsultacijos metu.</p>
 </div></section>
 
@@ -59,7 +68,7 @@ footer{padding:32px 16px 96px;color:#5b6570;font-size:14px}
 <form id="callbackForm">
 <div><label for="name">Vardas</label><input id="name" name="vardas" required autocomplete="name"></div>
 <div><label for="phone">Telefonas</label><input id="phone" name="telefonas" required type="tel" autocomplete="tel"></div>
-<div><label for="service">Ko reikia?</label><select id="service" name="paslauga" required></select></div>
+<div><label for="service">Ko reikia?</label><select id="service" name="paslauga" required><option value="Burnos higiena">Burnos higiena</option><option value="Estetinis plombavimas">Estetinis plombavimas</option><option value="Endodontinis gydymas">Endodontinis gydymas</option><option value="Dantų implantai">Dantų implantai</option><option value="Dantų šalinimas">Dantų šalinimas</option><option value="Cirkonio keramikos vainikėlis">Cirkonio keramikos vainikėlis</option><option value="Dantų laminatės">Dantų laminatės</option><option value="Išimami dantų protezai">Išimami dantų protezai</option><option value="Dantų balinimas kapomis">Dantų balinimas kapomis</option><option value="Konsultacija">Konsultacija</option></select></div>
 <div><label for="time1">Pageidaujamas laikas</label><input id="time1" name="laikas1" required placeholder="Pvz. rytoj ryte"></div>
 <div><label for="time2">Antras variantas</label><input id="time2" name="laikas2" placeholder="Neprivaloma"></div>
 <div><label for="note">Pastaba</label><input id="note" name="pastaba" placeholder="Trumpai"></div>
@@ -86,25 +95,7 @@ footer{padding:32px 16px 96px;color:#5b6570;font-size:14px}
 <footer>Mildena · Laukininkų g. 1, Klaipėda · +370 688 76177<br>Nuotrauka: Cedric Fauntleroy / Pexels</footer>
 <nav class="sticky"><a href="tel:+37068876177">Skambinti</a><a href="#uzklausa">Užklausa</a></nav>
 <script>
-const services=[
-["Burnos higiena","Apnašų ir akmenų šalinimas, poliravimas, profilaktika.","80–90 €"],
-["Estetinis plombavimas","Natūrali spalva ir forma. Vieno danties kaina.","140–180 €"],
-["Endodontinis gydymas","Šaknų kanalų gydymas. Vienas kanalas su plombavimu 80 €, laikina plomba 10 €, užpildymas kalciu 30 €.","80 €"],
-["Dantų implantai","Vieno danties implantas su implantavimu ir operaciniu rinkiniu. Vainikėlis atskirai.","680–880 €"],
-["Dantų šalinimas","Saugus pašalinimas. Protinio danties šalinimas 130–160 €.","60–80 €"],
-["Cirkonio keramikos vainikėlis","Danties formos ir spalvos atkūrimas. Ant implanto 680 €, cementavimas 40 €.","400 €"],
-["Dantų laminatės","Vieno danties porceliano laminatė.","400 €"],
-["Išimami dantų protezai","Pilnas arba dalinis nuimamas protezas 580 €, lanko atraminis protezas 880 €.","580 €"],
-["Dantų balinimas kapomis","Individualios kapos naudojimui namuose.","Kaina telefonu"],
-["Konsultacija","Gydantis dantis nemokama.","Nemokama"]];
-const box=document.getElementById('services'),sel=document.getElementById('service');
-services.forEach(([n,d,price])=>{
- const row=document.createElement('div');row.className='service';
- row.innerHTML='<div><h3></h3><p></p></div><div class="side"><div class="price"></div><a href="#uzklausa">Registruotis</a></div>';
- row.querySelector('h3').textContent=n;row.querySelector('p').textContent=d;row.querySelector('.price').textContent=price;
- row.querySelector('a').onclick=()=>sel.value=n;box.appendChild(row);
- const o=document.createElement('option');o.value=n;o.textContent=n;sel.appendChild(o);
-});
+document.querySelectorAll('[data-service]').forEach(a=>a.onclick=()=>document.getElementById('service').value=a.dataset.service);
 function status(){
  const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Vilnius'}));
  const d=now.getDay(),h=now.getHours()+now.getMinutes()/60,el=document.getElementById('openStatus');
