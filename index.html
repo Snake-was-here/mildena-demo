@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mildena — odontologijos klinika Klaipėdoje</title>
+<meta name="description" content="Mildena odontologijos klinika, Laukininkų g. 1, Klaipėda. Pirmadienį–ketvirtadienį 9–18 val. Registracija telefonu arba užklausa.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#17202a;background:#f7f5f0;font-size:16px;line-height:1.5;padding-bottom:72px}
+a{color:inherit}.wrap{max-width:960px;margin:auto;padding:0 16px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px;background:#fff;border-bottom:1px solid #ddd6c9}
+.logo{font-size:24px;font-weight:700;letter-spacing:.08em}.top a{font-weight:700;text-decoration:none}
+.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;background:#17202a}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.78));z-index:1}
+.hero .wrap{position:relative;z-index:2;padding-top:64px;padding-bottom:48px;width:100%}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:14px;font-weight:700}
+h1{font-size:48px;line-height:1.05;margin:12px 0;max-width:700px}h2{font-size:30px;margin:0 0 16px}h3{font-size:20px;margin:0}
+.lead{font-size:20px;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{min-height:54px;display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;background:#0b6e6e;color:#fff;text-decoration:none;font-weight:700;border:0;font-size:16px;cursor:pointer}
+.btn.alt{background:#fff;color:#17202a}.meta{margin-top:16px;font-weight:700}
+section{padding:48px 0}.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:2px solid #17202a;border-bottom:1px solid #ddd6c9;padding:24px 0}
+.offer b{font-size:30px;color:#0b6e6e;display:block}
+.service{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-bottom:1px solid #ddd6c9}
+.service p{margin:4px 0;color:#5b6570}.service a{font-weight:700;white-space:nowrap}
+.dark{background:#17202a;color:#fff}.dark p{color:#d8dee3}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}label{font-weight:700;display:block}
+input,select,textarea{width:100%;min-height:54px;margin-top:8px;padding:12px;font:inherit;border:1px solid #aeb8bf;background:#fff;color:#17202a}
+.full{grid-column:1/-1}textarea{min-height:96px}.small{font-size:14px}
+#summary{display:none;background:#fff;color:#17202a;padding:24px;margin-top:24px;white-space:pre-line}
+details{border-bottom:1px solid #ddd6c9;padding:16px 0}summary{font-weight:700;cursor:pointer;min-height:32px}
+.contact{font-size:20px}.phone{font-size:36px;font-weight:700;text-decoration:none}
+footer{padding:32px 16px 96px;color:#5b6570;font-size:14px}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;z-index:10}
+.sticky a{min-height:64px;display:flex;align-items:center;justify-content:center;background:#0b6e6e;color:#fff;font-weight:700;text-decoration:none}
+.sticky a:last-child{background:#17202a}
+:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+@media(max-width:700px){h1{font-size:36px}.hero{min-height:520px}.offer{grid-template-columns:1fr}form{grid-template-columns:1fr}.service{display:block}.phone{font-size:30px}}
+</style></head><body>
+<header class="top"><div class="logo">MILDENA</div><a href="tel:+37068876177">+370 688 76177</a></header>
+<main>
+<div class="hero"><img src="img/hero.jpg" width="1200" height="800" alt="Odontologas gydo pacientą klinikoje">
+<div class="wrap"><div class="eyebrow">Odontologijos klinika Klaipėdoje</div>
+<h1>Dantų gydymas Laukininkų g. 1</h1>
+<p class="lead">Registruokitės telefonu arba palikite užklausą. Laiką patvirtinsime telefonu.</p>
+<div class="actions"><a class="btn" href="tel:+37068876177">Skambinti</a><a class="btn alt" href="#uzklausa">Palikti užklausą</a></div>
+<p class="meta" id="openStatus">Pirmadienį–ketvirtadienį 9–18 val. · Laukininkų g. 1, Klaipėda</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Mildena+Laukininku+g.+1+Klaipeda">Kaip atvykti</a></p>
+</div></div>
+
+<section><div class="wrap"><div class="offer">
+<div><b>10%</b>naujiems pacientams</div><div><b>20%</b>burnos higienai</div><div><b>Nemokama</b>konsultacija gydantis dantis</div>
+</div></div></section>
+
+<section><div class="wrap"><h2>Paslaugos</h2>
+<div id="services"></div>
+<p>Kainą ir gydymo planą patvirtinsime telefonu arba konsultacijos metu.</p>
+</div></section>
+
+<section class="dark" id="uzklausa"><div class="wrap"><h2>Palikite užklausą</h2>
+<p>Jei skauda dantį, skambinkite <a href="tel:+37068876177">+370 688 76177</a>. Forma skirta registracijos užklausai, ne medicininiam patarimui.</p>
+<form id="callbackForm">
+<div><label for="name">Vardas</label><input id="name" name="vardas" required autocomplete="name"></div>
+<div><label for="phone">Telefonas</label><input id="phone" name="telefonas" required type="tel" autocomplete="tel"></div>
+<div><label for="service">Ko reikia?</label><select id="service" name="paslauga" required></select></div>
+<div><label for="time1">Pageidaujamas laikas</label><input id="time1" name="laikas1" required placeholder="Pvz. rytoj ryte"></div>
+<div><label for="time2">Antras variantas</label><input id="time2" name="laikas2" placeholder="Neprivaloma"></div>
+<div><label for="note">Pastaba</label><input id="note" name="pastaba" placeholder="Trumpai"></div>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<div class="full"><button class="btn" type="submit">Siųsti užklausą</button>
+<p class="small">Duomenys naudojami tik susisiekti dėl užklausos.</p></div>
+</form><div id="summary" role="status"></div>
+</div></section>
+
+<section><div class="wrap"><h2>Dažni klausimai</h2>
+<details><summary>Kada dirbate?</summary><p>Pirmadienį–ketvirtadienį 9–18 val. Penktadienį–sekmadienį nedirbame.</p></details>
+<details><summary>Kur esate?</summary><p>Laukininkų g. 1, Klaipėda.</p></details>
+<details><summary>Kaip registruotis?</summary><p>Skambinkite +370 688 76177 arba palikite užklausą šiame puslapyje. Laiką patvirtinsime telefonu.</p></details>
+<details><summary>Ar yra nuolaidų?</summary><p>Naujiems pacientams 10%, burnos higienai 20%. Konsultacija gydantis dantis nemokama.</p></details>
+<details><summary>Kiek kainuos gydymas?</summary><p>Kainą patikslinkite telefonu arba konsultacijos metu, kai bus aiškus gydymo planas.</p></details>
+</div></section>
+
+<section><div class="wrap contact"><h2>Kontaktai</h2>
+<p><a class="phone" href="tel:+37068876177">+370 688 76177</a></p>
+<p>Laukininkų g. 1, Klaipėda<br>Pirmadienį–ketvirtadienį 9–18 val.<br><a href="mailto:info@mildena.lt">info@mildena.lt</a></p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Mildena+Laukininku+g.+1+Klaipeda">Kaip atvykti</a></p>
+</div></section>
+</main>
+<footer>Mildena · Laukininkų g. 1, Klaipėda · +370 688 76177<br>Nuotrauka: Cedric Fauntleroy / Pexels</footer>
+<nav class="sticky"><a href="tel:+37068876177">Skambinti</a><a href="#uzklausa">Užklausa</a></nav>
+<script>
+const services=[
+["Burnos higiena","Apnašų ir akmenų šalinimas, poliravimas, profilaktika."],
+["Estetinis plombavimas","Natūrali spalva ir forma."],
+["Endodontinis gydymas","Šaknų kanalų gydymas, danties išsaugojimas."],
+["Dantų implantai","Trūkstamų dantų atkūrimas implantais."],
+["Dantų šalinimas","Saugus pašalinimas, skausmo mažinimas."],
+["Cirkonio keramikos vainikėlis","Danties formos ir spalvos atkūrimas."],
+["Dantų laminatės","Šypsenos defektų sprendimas."],
+["Išimami dantų protezai","Pagerintas kramtymas be operacijos."],
+["Dantų balinimas kapomis","Individualios kapos naudojimui namuose."],
+["Konsultacija","Gydantis dantis nemokama."]];
+const box=document.getElementById('services'),sel=document.getElementById('service');
+services.forEach(([n,d])=>{
+ const row=document.createElement('div');row.className='service';
+ row.innerHTML='<div><h3></h3><p></p></div><a href="#uzklausa">Registruotis</a>';
+ row.querySelector('h3').textContent=n;row.querySelector('p').textContent=d;
+ row.querySelector('a').onclick=()=>sel.value=n;box.appendChild(row);
+ const o=document.createElement('option');o.value=n;o.textContent=n;sel.appendChild(o);
+});
+function status(){
+ const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Vilnius'}));
+ const d=now.getDay(),h=now.getHours()+now.getMinutes()/60,el=document.getElementById('openStatus');
+ if(d>=1&&d<=4&&h>=9&&h<18)el.textContent='Dabar atidaryta · šiandien iki 18:00 · Laukininkų g. 1, Klaipėda';
+ else el.textContent='Dabar uždaryta · pirmadienį–ketvirtadienį 9–18 val. · Laukininkų g. 1, Klaipėda';
+}status();
+document.getElementById('callbackForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const f=new FormData(e.target);
+ const lines=['Užklausa paruošta:','Vardas: '+f.get('vardas'),'Telefonas: '+f.get('telefonas'),'Paslauga: '+f.get('paslauga'),'Pageidaujamas laikas: '+f.get('laikas1')];
+ if(f.get('laikas2'))lines.push('Antras variantas: '+f.get('laikas2'));
+ if(f.get('pastaba'))lines.push('Pastaba: '+f.get('pastaba'));
+ lines.push('Laiką patvirtinsime telefonu. Jei skauda, skambinkite +370 688 76177.');
+ const s=document.getElementById('summary');s.textContent=lines.join('\n');s.style.display='block';s.scrollIntoView({behavior:'smooth'});
+});
+</script></body></html>
