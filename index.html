@@ -19,7 +19,7 @@ h1{font-size:48px;line-height:1.05;margin:12px 0;max-width:700px}h2{font-size:30
 section{padding:48px 0}.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:2px solid #17202a;border-bottom:1px solid #ddd6c9;padding:24px 0}
 .offer b{font-size:30px;color:#0b6e6e;display:block}
 .service{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-bottom:1px solid #ddd6c9}
-.service p{margin:4px 0;color:#5b6570}.service a{font-weight:700;white-space:nowrap}
+.service p{margin:4px 0;color:#5b6570}.service a{font-weight:700;white-space:nowrap}.price{font-size:20px;font-weight:700;color:#0b6e6e;white-space:nowrap;text-align:right}.service .side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
 .dark{background:#17202a;color:#fff}.dark p{color:#d8dee3}
 form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}label{font-weight:700;display:block}
 input,select,textarea{width:100%;min-height:54px;margin-top:8px;padding:12px;font:inherit;border:1px solid #aeb8bf;background:#fff;color:#17202a}
@@ -32,7 +32,7 @@ footer{padding:32px 16px 96px;color:#5b6570;font-size:14px}
 .sticky a{min-height:64px;display:flex;align-items:center;justify-content:center;background:#0b6e6e;color:#fff;font-weight:700;text-decoration:none}
 .sticky a:last-child{background:#17202a}
 :focus-visible{outline:3px solid #f0b429;outline-offset:2px}
-@media(max-width:700px){h1{font-size:36px}.hero{min-height:520px}.offer{grid-template-columns:1fr}form{grid-template-columns:1fr}.service{display:block}.phone{font-size:30px}}
+@media(max-width:700px){.service .side{align-items:flex-start;margin-top:8px}h1{font-size:36px}.hero{min-height:520px}.offer{grid-template-columns:1fr}form{grid-template-columns:1fr}.service{display:block}.phone{font-size:30px}}
 </style></head><body>
 <header class="top"><div class="logo">MILDENA</div><a href="tel:+37068876177">+370 688 76177</a></header>
 <main>
@@ -51,7 +51,7 @@ footer{padding:32px 16px 96px;color:#5b6570;font-size:14px}
 
 <section><div class="wrap"><h2>Paslaugos</h2>
 <div id="services"></div>
-<p>Kainą ir gydymo planą patvirtinsime telefonu arba konsultacijos metu.</p>
+<p>Dirbame su ligonių kasomis. Tikslią kainą ir gydymo planą patvirtinsime telefonu arba konsultacijos metu.</p>
 </div></section>
 
 <section class="dark" id="uzklausa"><div class="wrap"><h2>Palikite užklausą</h2>
@@ -74,7 +74,7 @@ footer{padding:32px 16px 96px;color:#5b6570;font-size:14px}
 <details><summary>Kur esate?</summary><p>Laukininkų g. 1, Klaipėda.</p></details>
 <details><summary>Kaip registruotis?</summary><p>Skambinkite +370 688 76177 arba palikite užklausą šiame puslapyje. Laiką patvirtinsime telefonu.</p></details>
 <details><summary>Ar yra nuolaidų?</summary><p>Naujiems pacientams 10%, burnos higienai 20%. Konsultacija gydantis dantis nemokama.</p></details>
-<details><summary>Kiek kainuos gydymas?</summary><p>Kainą patikslinkite telefonu arba konsultacijos metu, kai bus aiškus gydymo planas.</p></details>
+<details><summary>Kiek kainuos gydymas?</summary><p>Pavyzdžiui, burnos higiena 80–90 €, dantų šalinimas 60–80 €. Tikslią kainą patikslinkite telefonu arba konsultacijos metu, kai bus aiškus gydymo planas. Dirbame su ligonių kasomis.</p></details>
 </div></section>
 
 <section><div class="wrap contact"><h2>Kontaktai</h2>
@@ -87,21 +87,21 @@ footer{padding:32px 16px 96px;color:#5b6570;font-size:14px}
 <nav class="sticky"><a href="tel:+37068876177">Skambinti</a><a href="#uzklausa">Užklausa</a></nav>
 <script>
 const services=[
-["Burnos higiena","Apnašų ir akmenų šalinimas, poliravimas, profilaktika."],
-["Estetinis plombavimas","Natūrali spalva ir forma."],
-["Endodontinis gydymas","Šaknų kanalų gydymas, danties išsaugojimas."],
-["Dantų implantai","Trūkstamų dantų atkūrimas implantais."],
-["Dantų šalinimas","Saugus pašalinimas, skausmo mažinimas."],
-["Cirkonio keramikos vainikėlis","Danties formos ir spalvos atkūrimas."],
-["Dantų laminatės","Šypsenos defektų sprendimas."],
-["Išimami dantų protezai","Pagerintas kramtymas be operacijos."],
-["Dantų balinimas kapomis","Individualios kapos naudojimui namuose."],
-["Konsultacija","Gydantis dantis nemokama."]];
+["Burnos higiena","Apnašų ir akmenų šalinimas, poliravimas, profilaktika.","80–90 €"],
+["Estetinis plombavimas","Natūrali spalva ir forma. Vieno danties kaina.","140–180 €"],
+["Endodontinis gydymas","Šaknų kanalų gydymas. Vienas kanalas su plombavimu 80 €, laikina plomba 10 €, užpildymas kalciu 30 €.","80 €"],
+["Dantų implantai","Vieno danties implantas su implantavimu ir operaciniu rinkiniu. Vainikėlis atskirai.","680–880 €"],
+["Dantų šalinimas","Saugus pašalinimas. Protinio danties šalinimas 130–160 €.","60–80 €"],
+["Cirkonio keramikos vainikėlis","Danties formos ir spalvos atkūrimas. Ant implanto 680 €, cementavimas 40 €.","400 €"],
+["Dantų laminatės","Vieno danties porceliano laminatė.","400 €"],
+["Išimami dantų protezai","Pilnas arba dalinis nuimamas protezas 580 €, lanko atraminis protezas 880 €.","580 €"],
+["Dantų balinimas kapomis","Individualios kapos naudojimui namuose.","Kaina telefonu"],
+["Konsultacija","Gydantis dantis nemokama.","Nemokama"]];
 const box=document.getElementById('services'),sel=document.getElementById('service');
-services.forEach(([n,d])=>{
+services.forEach(([n,d,price])=>{
  const row=document.createElement('div');row.className='service';
- row.innerHTML='<div><h3></h3><p></p></div><a href="#uzklausa">Registruotis</a>';
- row.querySelector('h3').textContent=n;row.querySelector('p').textContent=d;
+ row.innerHTML='<div><h3></h3><p></p></div><div class="side"><div class="price"></div><a href="#uzklausa">Registruotis</a></div>';
+ row.querySelector('h3').textContent=n;row.querySelector('p').textContent=d;row.querySelector('.price').textContent=price;
  row.querySelector('a').onclick=()=>sel.value=n;box.appendChild(row);
  const o=document.createElement('option');o.value=n;o.textContent=n;sel.appendChild(o);
 });
